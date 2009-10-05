@@ -29,7 +29,6 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
                             O p e n M A X   w r a p p e r s
                              O p e n  M A X   C o r e
 
-*//** @file qc_registry_table_8k.c
   This module contains the registry table for the QCOM's OpenMAX core.
 
 *//*========================================================================*/
