@@ -4,3 +4,7 @@ all:
 
 install:
 	$(MAKE) -C omxcore install
+
+.PHONY: clean
+clean:
+	$(MAKE) -C omxcore clean

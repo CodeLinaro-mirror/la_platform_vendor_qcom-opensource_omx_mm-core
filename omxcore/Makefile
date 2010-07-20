@@ -28,10 +28,13 @@ CPPFLAGS += -Isrc/common
 # linker flags for shared objects
 LDFLAGS_SO += -shared
 
+# hard coding target for 7630
+TARGET ?= 7630
+
 # defintions
 LIBMAJOR := $(basename $(basename $(LIBVER)))
-LIBINSTALLDIR := $(DESTDIR)usr/lib
-INCINSTALLDIR := $(DESTDIR)usr/include
+LIBINSTALLDIR := $(DESTDIR)/usr/lib
+INCINSTALLDIR := $(DESTDIR)/usr/include
 
 # ---------------------------------------------------------------------------------
 #					BUILD
@@ -48,16 +51,17 @@ install:
 	cd $(LIBINSTALLDIR) && ln -s libOmxCore.so.$(LIBMAJOR) libOmxCore.so
 	install -m 644 inc/*.h $(INCINSTALLDIR)
 
+.PHONY: clean
+clean:
+	rm -f libOmxCore.so.$(LIBVER)
+
 # ---------------------------------------------------------------------------------
 #				COMPILE LIBRARY
 # ---------------------------------------------------------------------------------
 
 SRCS := src/common/qc_omx_core.c
-SRCS += src/8x50A/qc_registry_table.c
+SRCS += src/$(TARGET)/qc_registry_table.c
 SRCS += src/common/omx_core_cmp.cpp
-
-LDLIBS := -lrt
-LDLIBS += -lpthread
 
 libOmxCore.so.$(LIBVER): $(SRCS)
 	$(CC) $(CPPFLAGS) $(CFLAGS) $(CFLAGS_SO) $(LDFLAGS_SO) -Wl,-soname,libOmxCore.so.$(LIBMAJOR) -o $@ $^ $(LDLIBS)
