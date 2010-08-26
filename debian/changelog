@@ -2,4 +2,5 @@ mm-core (0.0.1-1) unstable; urgency=low
 
   * Initial Debian packaging
 
- -- Linux Build <linux.build@codeaurora.org>  Mon, 19 Jul 2010 20:37:59 -0600
+ -- . <@>  Mon, 19 Jul 2010 20:37:59 -0600
+
