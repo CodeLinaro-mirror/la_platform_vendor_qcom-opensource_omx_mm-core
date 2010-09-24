@@ -63,6 +63,9 @@ SRCS := src/common/qc_omx_core.c
 SRCS += src/$(TARGET)/qc_registry_table.c
 SRCS += src/common/omx_core_cmp.cpp
 
+LDLIBS := -ldl
+LDLIBS += -lstdc++
+
 libOmxCore.so.$(LIBVER): $(SRCS)
 	$(CC) $(CPPFLAGS) $(CFLAGS) $(CFLAGS_SO) $(LDFLAGS_SO) -Wl,-soname,libOmxCore.so.$(LIBMAJOR) -o $@ $^ $(LDLIBS)
 
