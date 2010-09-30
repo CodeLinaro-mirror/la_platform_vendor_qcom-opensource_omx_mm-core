@@ -128,7 +128,11 @@ omx_core_cb_type core[] =
        NULL
     },
     NULL,   // Shared object library handle
+    #ifdef _ANDROID_
     "libOmxVdec.so",
+    #else
+    "libmm-vdec-omxdivx.so.1",
+    #endif
     {
       "video_decoder.divx"
     }
