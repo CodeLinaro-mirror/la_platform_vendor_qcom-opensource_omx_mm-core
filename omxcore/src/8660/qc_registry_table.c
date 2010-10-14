@@ -50,11 +50,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxVdec.so",
-    #else
-    "libmm-vdec-omxh264.so.1",
-    #endif
     {
       "video_decoder.avc"
     }
@@ -70,11 +66,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxVdec.so",
-    #else
-    "libmm-vdec-omxmp4.so.1",
-    #endif
     {
       "video_decoder.mpeg4"
     }
@@ -90,13 +82,57 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxVdec.so",
-    #else
-    "libmm-vdec-omxwmv.so.1",
-    #endif
     {
       "video_decoder.vc1"
+    }
+  },
+  {
+    "OMX.qcom.video.decoder.wmv",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxVdec.so",
+    {
+      "video_decoder.vc1"
+    }
+  },
+  {
+    "OMX.qcom.video.decoder.divx",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxVdec.so",
+    {
+      "video_decoder.divx"
+    }
+  },
+  {
+    "OMX.qcom.video.decoder.divx311",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxVdec.so",
+    {
+      "video_decoder.divx"
     }
   },
   {
@@ -110,11 +146,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxVdec.so",
-    #else
-    "libmm-vdec-omxmp4.so.1",
-    #endif
     {
       "video_decoder.h263"
     }
@@ -130,11 +162,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxVenc.so",
-    #else
-    "libmm-venc-omx.so.1",
-    #endif
     {
       "video_encoder.mpeg4"
     }
@@ -150,11 +178,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxVenc.so",
-    #else
-    "libmm-venc-omx.so.1",
-    #endif
     {
       "video_encoder.h263",
     }
@@ -170,11 +194,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxVenc.so",
-    #else
-    "libmm-venc-omx.so.1",
-    #endif
     {
       "video_encoder.avc"
     }
@@ -190,11 +210,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxMp3Dec.so",
-    #else
-    "libmm-adec-omxmp3.so.1",
-    #endif
     {
       "audio_decoder.mp3"
     }
@@ -210,11 +226,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAacDec.so",
-    #else
-    "libmm-adec-omxaac.so.1",
-    #endif
     {
       "audio_decoder.aac"
     }
@@ -230,11 +242,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxMp3Dec.so",
-    #else
-    "libmm-adec-omxmp3.so.1",
-    #endif
     {
       "audio_decoder.mp3"
     }
@@ -250,11 +258,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAacDec.so",
-    #else
-    "libmm-adec-omxaac.so.1",
-    #endif
     {
       "audio_decoder.aac"
     }
@@ -270,11 +274,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAmrDec.so",
-    #else
-    "libmm-adec-omxamr.so.1",
-    #endif
     {
       "audio_decoder.amrnb"
     }
@@ -290,11 +290,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAmrDec.so",
-    #else
-    "libmm-adec-omxamr.so.1",
-    #endif
     {
       "audio_decoder.amrnb"
     }
@@ -310,11 +306,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAacEnc.so",
-    #else
-    "libmm-aenc-omxaac.so.1",
-    #endif
     {
       "audio_encoder.aac"
     }
@@ -330,11 +322,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
-    "libOmxQcelpDec.so",
-    #else
-    "libmm-adec-omxQcelp13.so.1",
-    #endif
+    "libOmxQcelp13Dec.so",
     {
       "audio_decoder.Qcelp13"
     }
@@ -350,11 +338,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
-    "libOmxQcelpDec.so",
-    #else
-    "libmm-adec-omxQcelp13.so.1",
-    #endif
+    "libOmxQcelp13Dec.so",
     {
       "audio_decoder.Qcelp13"
     }
@@ -370,11 +354,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxEvrcDec.so",
-    #else
-    "libmm-adec-omxevrc.so.1",
-    #endif
     {
       "audio_decoder.evrc"
     }
@@ -390,17 +370,13 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxEvrcDec.so",
-    #else
-    "libmm-adec-omxevrc.so.1",
-    #endif
     {
       "audio_decoder.evrc"
     }
   },
   {
-    "OMX.qcom.audio.encoder.tunneled.amr",
+    "OMX.qcom.audio.encoder.tunneled.amrnb",
     NULL,   // Create instance function
     // Unique instance handle
     {
@@ -410,13 +386,9 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAmrEnc.so",
-    #else
-    "libmm-aenc-omxamr.so.1",
-    #endif
     {
-      "audio_encoder.amr"
+      "audio_encoder.amrnb"
     }
   },
   {
@@ -430,11 +402,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxWmaDec.so",
-    #else
-    "libmm-adec-omxwma.so.1",
-    #endif
     {
       "audio_decoder.wma"
     }
@@ -450,11 +418,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxWmaDec.so",
-    #else
-    "libmm-adec-omxwma.so.1",
-    #endif
     {
       "audio_decoder.wma"
     }
@@ -470,11 +434,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxWmaDec.so",
-    #else
-    "libmm-adec-omxwma.so.1",
-    #endif
     {
       "audio_decoder.wma"
     }
@@ -490,11 +450,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxWmaDec.so",
-    #else
-    "libmm-adec-omxwma.so.1",
-    #endif
     {
       "audio_decoder.wma"
     }
@@ -510,11 +466,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAmrwbDec.so",
-    #else
-    "libmm-adec-omxamrwb.so.1",
-    #endif
     {
       "audio_decoder.amrwb"
     }
@@ -530,11 +482,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAmrwbDec.so",
-    #else
-    "libmm-adec-omxamrwb.so.1",
-    #endif
     {
       "audio_decoder.amrwb"
     }
@@ -550,11 +498,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-     #ifdef _ANDROID_
     "libOmxAmrwbDec.so",
-    #else
-    "libmm-adec-omxamrwb.so.1",
-    #endif
     {
       "audio_decoder.amrwbp"
     }
@@ -570,11 +514,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAmrwbDec.so",
-    #else
-    "libmm-adec-omxamrwb.so.1",
-    #endif
     {
       "audio_decoder.amrwbp"
     }
@@ -590,11 +530,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxQcelp13Enc.so",
-    #else
-    "libmm-aenc-omxqcelp13.so.1",
-    #endif
     {
       "audio_encoder.qcelp13"
     }
@@ -610,11 +546,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxEvrcEnc.so",
-    #else
-    "libmm-aenc-omxevrc.so.1",
-    #endif
     {
       "audio_encoder.evrc"
     }
@@ -630,11 +562,7 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAdpcmDec.so",
-    #else
-    "libmm-adec-omxadpcm.so.1",
-    #endif
     {
       "audio_decoder.adpcm"
     }
@@ -650,15 +578,91 @@ omx_core_cb_type core[] =
       NULL
     },
     NULL,   // Shared object library handle
-    #ifdef _ANDROID_
     "libOmxAdpcmDec.so",
-    #else
-    "libmm-adec-omxadpcm.so.1",
-    #endif
     {
       "audio_decoder.adpcm"
     }
-  }
+  },
+  {
+    "OMX.qcom.audio.encoder.tunneled.aac",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxAacEnc.so",
+    {
+      "audio_encoder.aac"
+    }
+  },
+  {
+    "OMX.qcom.audio.encoder.aac",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxAacEnc.so",
+    {
+      "audio_encoder.aac"
+    }
+  },
+  {
+    "OMX.qcom.audio.encoder.qcelp13",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxQcelp13Enc.so",
+    {
+      "audio_encoder.qcelp13"
+    }
+  },
+  {
+    "OMX.qcom.audio.encoder.evrc",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxEvrcEnc.so",
+    {
+      "audio_encoder.evrc"
+    }
+  },
+  {
+    "OMX.qcom.audio.encoder.amrnb",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxAmrEnc.so",
+    {
+      "audio_encoder.amrnb"
+    }
+  },
 };
 
 const unsigned int SIZE_OF_CORE = sizeof(core) / sizeof(omx_core_cb_type);
