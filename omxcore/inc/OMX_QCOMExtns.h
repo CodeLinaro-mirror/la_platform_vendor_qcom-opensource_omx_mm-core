@@ -314,7 +314,9 @@ enum OMX_QCOM_EXTN_INDEXTYPE
 
     OMX_QcomIndexParamVideoSyncFrameDecodingMode = 0x7F00000F,
 
-    OMX_QcomIndexParamVideoDecoderPictureOrder = 0x7F000010
+    OMX_QcomIndexParamVideoDecoderPictureOrder = 0x7F000010,
+
+    OMX_QcomIndexParamVideoPostProcDeblocking = 0x7F000011
 };
 
 /**
