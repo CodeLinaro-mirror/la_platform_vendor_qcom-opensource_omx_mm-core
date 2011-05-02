@@ -326,7 +326,11 @@ enum OMX_QCOM_EXTN_INDEXTYPE
 
     OMX_QcomIndexParamInterlaceExtraData = 0x7F000014,
 
-    OMX_QcomIndexParamH264TimeInfo = 0x7F000015
+    OMX_QcomIndexParamH264TimeInfo = 0x7F000015,
+
+    OMX_GoogleAndroidIndexEnableAndroidNativeBuffers = 0x7F000017,
+
+    OMX_GoogleAndroidIndexUseAndroidNativeBuffer = 0x7F000018
 };
 
 /**
