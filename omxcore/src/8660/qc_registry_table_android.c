@@ -250,22 +250,6 @@ omx_core_cb_type core[] =
     }
   },
   {
-    "OMX.qcom.audio.decoder.amrwbp",
-    NULL, // Create instance function
-    // Unique instance handle
-    {
-      NULL,
-      NULL,
-      NULL,
-      NULL
-    },
-    NULL,  // Shared object library handle
-    "libOmxAmrwbDec.so",
-    {
-      "audio_decoder.amrwbp"
-    }
-  },
-  {
     "OMX.qcom.audio.decoder.wma",
     NULL, // Create instance function
     // Unique instance handle
@@ -377,8 +361,24 @@ omx_core_cb_type core[] =
       "audio_decoder.aac"
     }
   },
+ {
+    "OMX.qcom.audio.decoder.multiaac",
+    NULL,   // Create instance function
+    // Unique instance handle
+    {
+      NULL,
+      NULL,
+      NULL,
+      NULL
+    },
+    NULL,   // Shared object library handle
+    "libOmxAacDec.so",
+    {
+      "audio_decoder.aac"
+    }
+  },
   {
-    "drm.play" DRMPLAY_API_VERSION,
+    "drm.play",
     NULL, // Create instance function
     // Unique instance handle
     {
