@@ -1,5 +1,5 @@
 /*--------------------------------------------------------------------------
-Copyright (c) 2009-2012, Code Aurora Forum. All rights reserved.
+Copyright (c) 2009-2013, The Linux Foundation. All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -8,7 +8,7 @@ modification, are permitted provided that the following conditions are met:
     * Redistributions in binary form must reproduce the above copyright
       notice, this list of conditions and the following disclaimer in the
       documentation and/or other materials provided with the distribution.
-    * Neither the name of Code Aurora nor
+    * Neither the name of The Linux Foundation nor
       the names of its contributors may be used to endorse or promote
       products derived from this software without specific prior written
       permission.
@@ -318,6 +318,7 @@ enum OMX_QCOM_EXTN_INDEXTYPE
 
     OMX_QcomIndexQueryNumberOfVideoDecInstance = 0x7F00000E,
 
+
     OMX_QcomIndexParamVideoSyncFrameDecodingMode = 0x7F00000F,
 
     OMX_QcomIndexParamVideoDecoderPictureOrder = 0x7F000010,
@@ -357,6 +358,8 @@ enum OMX_QCOM_EXTN_INDEXTYPE
 
     /*"OMX.QCOM.index.param.video.EnableSmoothStreaming"*/
     OMX_QcomIndexParamEnableSmoothStreaming = 0x7F000020,
+
+    OMX_QcomIndexEnableH263PlusPType = 0x7F000023,
 };
 
 /**
